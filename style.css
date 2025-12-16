@@ -1,0 +1,53 @@
+
+.kropki {
+    list-style-type: disc;
+    color: darkblue;
+}
+.kropki li {
+    color: navy;
+}
+
+.kwadraty {
+    list-style-type: square;
+    background-color: #f0f0f0;
+}
+.kwadraty li {
+    color: darkgreen;
+}
+
+
+.numerowana {
+    list-style-type: decimal;
+    color: darkred;
+}
+.numerowana li {
+    color: brown;
+}
+
+.inside {
+    list-style-position: inside;
+    list-style-type: circle;
+    background-color: #e0f7fa;
+}
+.inside li {
+    color: teal;
+}
+
+
+.outside {
+    list-style-position: outside;
+    list-style-type: circle;
+    background-color: #fff3e0;
+}
+.outside li {
+    color: orange;
+}
+
+
+.bez-punktora {
+    list-style: none; 
+    background-color: black;
+}
+.bez-punktora li {
+    color: white;
+}
